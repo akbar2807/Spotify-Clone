@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player : Music for everyone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="icon" href="./assets/logo.png">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="main">
+        <!-- SideBar -->
+        <div class="side-bar">
+            <!-- div - 1 -->
+            <div class="sec1">
+                <div class="library">
+                    <a href="#" style="text-decoration: none;"><b>Your Library</b></a>
+                </div>
+                <div class="plus">
+                    <a href="#"><i class="fa-solid fa-plus"></i></a>
+                </div>
+            </div>
+            <!-- div - 2 -->
+            <div class="sec2">
+                <button>Playlists</button>
+                <button>Artists</button>
+                <button>Albums</button>
+            </div>
+            <!-- div - 3 -->
+            <div class="sec3">
+                <div class="search">
+                    <a href="#" style="text-decoration: none;"><i class="fa-solid fa-magnifying-glass"></i></a>
+                </div>
+                <div class="recent">
+                    Recents <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+            <!-- div - 4 -->
+            <div class="sec4">
+                <i class="fa-solid fa-square-plus"></i>&nbsp; Add Your Playlist &hearts;
+            </div>
+            <!-- div - 5 -->
+            <div class="sec5">
+                <a href="#"><b>Legal</b></a>&nbsp;&nbsp;&nbsp;
+                <a href="#"><b>Safety & Privacy Center</b></a> <br>
+                <a href="#"><b>Privacy Policies</b></a>&nbsp;&nbsp;&nbsp;
+                <a href="#"><b>Cookies</b></a>&nbsp;&nbsp;&nbsp;
+                <a href="#"><b>About Adds</b></a>&nbsp;&nbsp;&nbsp;
+                <a href="#"><b>Accessibility</b></a><br>
+                <a href="#" style="font-size: 0.9rem;"><b>Cookies</b></a><br><br>
+            </div>
+            <!-- div - 6 -->
+            <div class="sec6">
+                <button><i class="bi bi-globe"></i>&nbsp;<b>English</b></button>
+            </div>            
+        </div>
+
+        <!-- NavBar -->
+        <div class="navbar">
+            <div class="nav" style="display: flex; gap: 20px; align-items: center;">
+                <!-- List - 1 -->
+                <ul class="list1" style="display: flex; gap: 30px; list-style-type: none;">
+                    <li>
+                         <i class="fa-brands fa-spotify" style="font-size: 1.5rem; margin-top: 7px;"></i> 
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-house" style="font-size: 1.4rem; margin-top: 7px;"></i>
+                    </li>
+                    <li>
+                        <input type="search" placeholder=" What do you want to Play? " >
+                    </li>
+                </ul>
+                <!-- List - 2 -->
+                <ul class="list2" style="display: flex; gap: 10px; list-style-type: none;">
+                    <li>
+                        <a href="#"><b>Premium</b></a>
+                    </li>
+                    <li>
+                        <a href="#"><b>Support</b></a>
+                    </li>
+                    <li>
+                        <a href="#"><b>Download</b></a>
+                    </li>
+                </ul>
+                <!-- List - 3 -->
+                <ul class="list3" style="display: flex; gap: 20px; align-items: center; font-size: 0.9rem; list-style-type: none;">
+                    <li>
+                        <a href="#">
+                            <i class="fa-solid fa-circle-arrow-down"></i>
+                            <b></i>Install App</b>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <b>Sign Up</b>
+                        </a>
+                    </li>
+                    <li>
+                        <button style="padding: 8px 12px; border-radius: 30px; border: 2px solid white;">
+                            <b>Log In</b>
+                        </button>
+                    </li>
+                </ul>    
+            </div> 
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Sec 1 -->
+            <div class="nav2">
+                <button class="btn btn-light">All</button>&nbsp;
+                <button class="btn btn-outline-light">Music</button>&nbsp;
+                <button class="btn btn-outline-light">Podcasts</button>&nbsp;
+            </div>
+            <!-- Sec 2 -->
+            <div class="ts">
+                <p style="font-size: 1.3rem;"><b>Trending Songs</b></p>
+                <a href="#" style=" font-weight: 400; font-size: 0.8rem;"><b>Show all</b></a>
+            </div>
+            <!-- Sec 3  -->
+            <div class="row">
+                <!-- Card - 1 -->
+                <div class="col">
+                    <div class="card">
+                        <div class="card-header">
+                            <img src="https://i.redd.it/y8rgvkhrci4d1.jpeg" alt="" height="200px" width="150px">
+                        </div>
+                        <div class="card-footer" style="font-size: 0.8rem; font-weight: bold;">
+                            Firestrom (From "OG")
+                        </div>
+                        <div class="card-footer" style="font-size: 0.7rem; opacity: 0.7;">
+                            Thaman S, Silambrasan TR
+                        </div>
+                    </div>
+                </div>
+                <!-- Card - 2 -->
+                <div class="col">
+                    <div class="card">
+                        <div class="card-header">
+                            <img src="https://www.wallsnapy.com/img_gallery/coolie-movie-rajini--poster-4k-download-9445507.jpg" alt="" height="200px" width="150px">
+                        </div>
+                        <div class="card-footer"  style="font-size: 0.8rem; font-weight: bold;">
+                            PowerHouse X Disco
+                            (From "Coolie") 
+                        </div>
+                        <div class="card-footer"  style="font-size: 0.7rem; opacity: 0.7;">
+                            Anirudh Ravichander, Arivu
+                        </div>
+                    </div>
+                </div>
+                <!-- Card - 3 -->
+                <div class="col">
+                    <div class="card">
+                        <div class="card-header">
+                            <img src="https://m.media-amazon.com/images/M/MV5BZWEwNmYwYTAtMmQxYS00ZTgwLWE0NmUtNGIwZDEyZmYwN2EwXkEyXkFqcGc@._V1_.jpg" alt="" height="200px" width="150px">
+                        </div>
+                        <div class="card-footer"  style="font-size: 0.8rem; font-weight: bold;">
+                            Fear Song (From "Devara")
+                        </div>
+                        <div class="card-footer"  style="font-size: 0.7rem; opacity: 0.7;">
+                            Anirudh Ravichander, Ramajogayya Sastry
+                        </div>
+                    </div>
+                </div>
+                <!-- Card - 4 -->
+                <div class="col">
+                    <div class="card">
+                        <div class="card-header">
+                            <img src="https://m.media-amazon.com/images/M/MV5BNTU0ZjYxOWItOWViMC00YWVlLWJlMGUtZjc1YWU0NTlhY2ZhXkEyXkFqcGc@._V1_.jpg" alt="" height="200px" width="150px">
+                        </div>
+                        <div class="card-footer"  style="font-size: 0.8rem; font-weight: bold;">
+                            Sound of Salaar
+                            (From "Salaar")
+                        </div>
+                        <div class="card-footer"  style="font-size: 0.7rem; opacity: 0.7;">
+                            Ravi Basrur, Yair Albeg Wain
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Sec - 4 -->
+            <div class="ts">
+                <p style="font-size: 1.3rem;"><b>Popular Artists</b></p>
+                <a href="#" style=" font-weight: 400; font-size: 0.8rem;"><b>Show all</b></a>
+            </div>
+            <div class="row">
+                <!-- Card-1 -->
+                <div class="col">
+                    <div class="carda">
+                        <div class="card-header">
+                            <img src="https://images.tribuneindia.com/cms/gall_content/2019/2/2019_2$largeimg05_Tuesday_2019_121455864.jpg" alt="" height="130px" width="130px" style="border-radius: 100%;">
+                        </div>
+                        <div class="card-footer" style="font-size: 0.9rem; text-align: center; font-weight: 600;">
+                            A.R. Rahman
+                        </div>
+                        <div class="card-footer" style="font-size: 0.9rem; text-align: center; opacity: 0.7;">
+                            Artist
+                        </div>
+                    </div>
+                </div>
+                <!-- Card-2 -->
+                <div class="col">
+                    <div class="carda">
+                        <div class="card-header">
+                            <img src="https://i.scdn.co/image/ab6761610000e5eb1263a7722e01be16b21ab944" alt="" height="130px" width="130px" style="border-radius: 100%;">
+                        </div>
+                        <div class="card-footer" style="font-size: 0.9rem; text-align: center; font-weight: 600;">
+                            Harris Jayaraj
+                        </div>
+                        <div class="card-footer" style="font-size: 0.9rem; text-align: center; opacity: 0.7;">
+                            Artist
+                        </div>
+                    </div>
+                </div>
+                <!-- Card-3 -->
+                <div class="col">
+                    <div class="carda">
+                        <div class="card-header">
+                            <img src="https://yt3.googleusercontent.com/ytc/AIdro_kA66CGEVLVE0h0YpG7iU87PR2QCQcKwFC6pnD_Xk7_pRo=s900-c-k-c0x00ffffff-no-rj" alt="" height="130px" width="130px" style="border-radius: 100%;">
+                        </div>
+                        <div class="card-footer" style="font-size: 0.9rem; text-align: center; font-weight: 600;">
+                            Devi Sri Prasad
+                        </div>
+                        <div class="card-footer" style="font-size: 0.9rem; text-align: center; opacity: 0.7;">
+                            Artist
+                        </div>
+                    </div>
+                </div>
+                <!-- Card-4 -->
+                <div class="col">
+                    <div class="carda">
+                        <div class="card-header">
+                            <img src="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da841f4ef6d157a32175539ce6ad" alt="" height="130px" width="130px" style="border-radius: 100%;">
+                        </div>
+                        <div class="card-footer" style="font-size: 0.9rem; text-align: center; font-weight: 600;">
+                            Mani Sharma
+                        </div>
+                        <div class="card-footer" style="font-size: 0.9rem; text-align: center; opacity: 0.7;">
+                            Artist
+                        </div>
+                    </div>
+                </div>
+                <!-- Card-5 -->
+                <div class="col">
+                    <div class="carda">
+                        <div class="card-header">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEaO9oNwP0hT6rCxrP1_xtB2Q_ORBTsB3cmw&s" alt="" height="130px" width="130px" style="border-radius: 100%;">
+                        </div>
+                        <div class="card-footer" style="font-size: 0.9rem; text-align: center; font-weight: 600;">
+                            Arijit Singh
+                        </div>
+                        <div class="card-footer" style="font-size: 0.9rem; text-align: center; opacity: 0.7;">
+                            Artist
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Sec - 5 -->
+            <div class="ts">
+                <p style="font-size: 1.3rem;"><b>Popular Albums & Singles</b></p>
+                <a href="#" style=" font-weight: 400; font-size: 0.8rem;"><b>Show all</b></a>
+            </div>
+            <div class="row">
+                <!-- Card - 1 -->
+                <div class="col">
+                    <div class="carda">
+                        <div class="card-header">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/d/dc/Orange_poster.jpg" alt="" height="180px" width="130px">
+                        </div><br>
+                        <div class="card-footer" style="font-size: 0.9rem; font-weight: bold;">
+                            Orange<br>
+                        </div>
+                        <div class="card-footer" style="font-size: 0.8rem; opacity: 0.7;">
+                            Harris Jayaraj
+                        </div>
+                    </div>
+                </div>
+                <!-- Card - 2 -->
+                <div class="col">
+                    <div class="carda">
+                        <div class="card-header">
+                            <img src="https://m.media-amazon.com/images/S/pv-target-images/f660a95899f7324b8593291348f78f551f32c1a40304042a43195ca71eb92931.jpg" alt="" height="180px" width="130px">
+                        </div><br>
+                        <div class="card-footer" style="font-size: 0.9rem; font-weight: 700;">
+                            Aashiqui 2
+                        </div>
+                        <div class="card-footer" style="font-size: 0.8rem; opacity: 0.7;">
+                            Mithoon, Ankit Tiwari, 
+                            Jeet Gannguli
+                        </div>
+                    </div>
+                </div>
+                <!-- Card - 3 -->
+                <div class="col">
+                    <div class="carda">
+                        <div class="card-header">
+                            <img src="https://m.media-amazon.com/images/M/MV5BOTIzMzQxNjgtNjk0ZC00YjAxLWEwOTctNTE1MWM3NzBlZGMwXkEyXkFqcGc@._V1_.jpg" alt="" height="180px" width="130px">
+                        </div><br>
+                        <div class="card-footer" style="font-size: 0.9rem; font-weight: 700;">
+                            Oye!
+                        </div>
+                        <div class="card-footer" style="font-size: 0.8rem; opacity: 0.7;">
+                            Yuvan Shankar Raja
+                        </div>
+                        
+                    </div>
+                </div>
+                <!-- Card - 4 -->
+                <div class="col">
+                    <div class="carda">
+                        <div class="card-header">
+                            <img src="https://c.saavncdn.com/253/Hi-Nanna-Telugu-Telugu-2023-20240109191037-500x500.jpg" alt="" height="180px" width="130px">
+                        </div><br>
+                        <div class="card-footer" style="font-size: 0.9rem; font-weight: 700;">
+                            Hi Nanna
+                        </div>
+                        <div class="card-footer" style="font-size: 0.8rem; opacity: 0.7;">
+                            Hesham Abdul Wahab
+                        </div>
+                    </div>
+                </div>
+                <!-- Card - 5 -->
+                <div class="col">
+                    <div class="carda">
+                        <div class="card-header">
+                            <img src="https://play-lh.googleusercontent.com/proxy/d-f0PsULUVPWBWnbNU2rUKjLS2VvgxXE8Vt9AJXZyfXLLTuuONaaOyepbDyItTgrPAr9RfZ11nrvU_uGKBKeKyogAZ0NqqCKHOIXWKZOWk0XlXjOQY5YWRdGrVA8Fbdz2OAacyRD4pE8XDOLcoj9w8eDsZSxIEoiyOc9cg" alt="" height="180px" width="130px">
+                        </div><br>
+                        <div class="card-footer" style="font-size: 0.9rem; font-weight: 700;">
+                            Radhe Shyam
+                        </div>
+                        <div class="card-footer" style="font-size: 0.8rem; opacity: 0.7;">
+                            Justin Prabhakaran
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Sec - 6 -->
+            <div class="ts">
+                <p style="font-size: 1.3rem;"><b>Popular Radio</b></p>
+                <a href="#" style=" font-weight: 400; font-size: 0.8rem;"><b>Show all</b></a>
+            </div>
+            <div class="row">
+                <!-- card - 1 -->
+                <div class="col">
+                    <div class="carda">
+                        <div class="card-header">
+                            <img src="https://pickasso.spotifycdn.com/image/ab67c0de0000deef/dt/v1/img/radio/artist/0oOet2f43PA68X5RxKobEy/en" alt="" height="130px" width="130px">
+                        </div><br>
+                        <div class="card-footer" style="font-size: 0.9rem; opacity: 0.7;">
+                            With A.R. Rahman, Atif<br>
+                            Aslam, Shanker-...
+                        </div>
+                    </div>
+                </div>
+                <!-- card - 2 -->
+                <div class="col">
+                    <div class="carda">
+                        <div class="card-header">
+                            <img src="https://pickasso.spotifycdn.com/image/ab67c0de0000deef/dt/v1/img/radio/artist/4YRxDV8wJFPHPTeXepOstw/en" alt="" height="130px" width="130px">
+                        </div><br>
+                        <div class="card-footer" style="font-size: 0.9rem; opacity: 0.7;">
+                            With Pritam, Jeet<br>
+                            Gannguli, Sachet...
+                        </div>
+                    </div>
+                </div>
+                <!-- card - 3 -->
+                <div class="col">
+                    <div class="carda">
+                        <div class="card-header">
+                            <img src="https://pickasso.spotifycdn.com/image/ab67c0de0000deef/dt/v1/img/radio/artist/3m49WVMU4zCkaVEKb8kFW7/de" alt="" height="130px" width="130px">
+                        </div><br>
+                        <div class="card-footer" style="font-size: 0.9rem; opacity: 0.7;">
+                            With Swarnalatha, Vaali,<br>
+                             Uma Ramanan...
+                        </div>
+                    </div>
+                </div>
+                <!-- card - 1 -->
+                <div class="col">
+                    <div class="carda">
+                        <div class="card-header">
+                            <img src="https://pickasso.spotifycdn.com/image/ab67c0de0000deef/dt/v1/img/radio/artist/2ae6PxICSOZHvjqiCcgon8/en" alt="" height="130px" width="130px">
+                        </div><br>
+                        <div class="card-footer" style="font-size: 0.9rem; opacity: 0.7;">
+                            With Ilaiyaraaja, Swarnalatha, <br>
+                            P. Susheela...
+                        </div>
+                    </div>
+                </div>
+                <!-- card - 1 -->
+                <div class="col">
+                    <div class="carda">
+                        <div class="card-header">
+                            <img src="https://pickasso.spotifycdn.com/image/ab67c0de0000deef/dt/v1/img/radio/artist/7qjJw7ZM2ekDSahLXPjIlN/fr" alt="" height="130px" width="130px">
+                        </div><br>
+                        <div class="card-footer" style="font-size: 0.9rem; opacity: 0.7;">
+                            With A.R. Rahman, Leon James,<br>
+                             Thaman S...
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Sec -7  -->
+            <div class="ts">
+                <p style="font-size: 1.3rem;"><b>Featured Charts</b></p>
+                <a href="#" style=" font-weight: 400; font-size: 0.8rem;"><b>Show all</b></a>
+            </div>
+            <div class="row">
+                <!-- card - 1 -->
+                <div class="col">
+                    <div class="carda">
+                        <div class="card-header">
+                            <img src="https://charts-images.scdn.co/assets/locale_en/regional/weekly/region_global_default.jpg" alt="" height="130px" width="130px">
+                        </div><br>
+                        <div class="card-footer" style="font-size: 0.8rem; opacity: 0.7;">
+                            Your weekly update of the most played...
+                        </div>
+                    </div>
+                </div>
+                <!-- card - 2 -->
+                <div class="col">
+                    <div class="carda">
+                        <div class="card-header">
+                            <img src="https://charts-images.scdn.co/assets/locale_en/regional/weekly/region_in_default.jpg" alt="" height="130px" width="130px">
+                        </div><br>
+                        <div class="card-footer" style="font-size: 0.8rem; opacity: 0.7;">
+                            Your weekly update of the most played...
+                        </div>
+                    </div>
+                </div>
+                <!-- card - 3 -->
+                <div class="col">
+                    <div class="carda">
+                        <div class="card-header">
+                            <img src="https://charts-images.scdn.co/assets/locale_en/regional/daily/region_in_default.jpg" alt="" height="130px" width="130px">
+                        </div><br>
+                        <div class="card-footer" style="font-size: 0.8rem; opacity: 0.7;">
+                            Your daily update of the most played...
+                        </div>
+                    </div>
+                </div>
+                <!-- card - 4 -->
+                <div class="col">
+                    <div class="carda">
+                        <div class="card-header">
+                            <img src="https://charts-images.scdn.co/assets/locale_en/regional/daily/region_global_default.jpg" alt="" height="130px" width="130px">
+                        </div><br>
+                        <div class="card-footer" style="font-size: 0.8rem; opacity: 0.7;">
+                            Your daily update of the most played...
+                        </div>
+                    </div>
+                </div>
+                <!-- card - 5 -->
+                <div class="col">
+                    <div class="carda">
+                        <div class="card-header">
+                            <img src="https://charts-images.scdn.co/assets/locale_en/viral/daily/region_global_default.jpg" alt="" height="130px" width="130px">
+                        </div><br>
+                        <div class="card-footer" style="font-size: 0.8rem; opacity: 0.7;">
+                            Your daily update of the most viral tracks...
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Sec - 8 -->
+            <div class="row sec8">
+                <div class="col">
+                    <ul style="list-style-type: none;">
+                        <li style="font-weight: bold;">Company</li>
+                        <li>
+                            <a href="#">About</a>
+                        </li>
+                        <li>
+                            <a href="#">Jobs</a>
+                        </li>
+                        <li>
+                            <a href="#">For the Record</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col">
+                    <ul style="list-style-type: none;">
+                        <li style="font-weight: bold;">Communities</li>
+                        <li>
+                            <a href="#">For Artists</a>
+                        </li>
+                        <li>
+                            <a href="#">For Developers</a>
+                        </li>
+                        <li>
+                            <a href="#">Advertising</a>
+                        </li>
+                        <li>
+                            <a href="#">Invertors</a>
+                        </li>
+                        <li>
+                            <a href="#">Vendors</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col">
+                    <ul style="list-style-type: none;">
+                        <li style="font-weight: bold;">Useful links</li>
+                        <li>
+                            <a href="#">Support</a>
+                        </li>
+                        <li>
+                            <a href="#">Free Mobile App</a>
+                        </li>
+                        <li>
+                            <a href="#">Popular by Country</a>
+                        </li>
+                        <li>
+                            <a href="#">Import by Music</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col">
+                    <ul style="list-style-type: none;">
+                        <li style="font-weight: bold;">Spotify Plans</li>
+                        <li>
+                            <a href="#" >Premium Individual</a>
+                        </li>
+                        <li>
+                            <a href="#">Premium Duo</a>
+                        </li>
+                        <li>
+                            <a href="#" >Premium Family</a>
+                        </li>
+                        <li>
+                            <a href="#" >Premium Student</a>
+                        </li>
+                        <li>
+                           <a href="#">Spotify Free</a> 
+                        </li>
+                    </ul>
+                </div>
+                <div class="col">
+                    <i class="bi bi-instagram" ></i>
+                    <i class="bi bi-twitter"></i>
+                    <i class="bi bi-facebook"></i>
+                </div>
+                <!-- Sec - 9 -->
+                <div class="sec9">
+                    © 2025 Akbar's Spotify 
+                </div>
+            </div>
+            
+        </div>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
